@@ -347,4 +347,4 @@ if st.button("🚀 SOẠN GIÁO ÁN NGAY"):
 
 # --- CHÂN TRANG ---
 st.markdown("---")
-st.markdown("<div style='text-align: center; color: #666;'>© 2025 - Phạm Đức Huy - Trường PTDTBT Tiểu học Mậu Lon - ĐT: 097 4109 364</div>", unsafe_allow_html=True)
+st.markdown("<div style='text-align: center; color: #666;'>© 2025 - Phạm Đức Huy - Trường PTDTBT Tiểu học Mậu Long - ĐT: 097 4109 364</div>", unsafe_allow_html=True)
